@@ -1,38 +1,39 @@
 # Instagram Growth Analysis
 
-Generated at: 2026-11-22T20:03:01+00:00
+Generated at: 2026-11-29T21:02:25+00:00
 
 ## Reach Top Posts
-- CONA 江古田店 / 江古田 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AERTIuuXsABwh8ZT5Z0Qlbx"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AMjZGc1Gh7DDItU0-qcEDkz"}} / https://www.instagram.com/p/DgDjtqTl1tp/
-- おにやんま 新橋店 / 新橋 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AxU2LyeZgcdQQFUWuSUPZWw"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A4PiC-dieac74xFNkU4JUDR"}} / https://www.instagram.com/p/DgAwkfDF_fL/
-- 食べ飲み放題 焼肉ダイニング ちからや 品川店 / 品川 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A2xScyZKjSHZDKDIFnxzIeB"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AFcdeKLspJdQqPBvx7uXH6c"}} / https://www.instagram.com/p/Df_94coGdD-/
-- 長男、ほそのたかし / 江古田 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A5M_fvkYayiClk-25QYU_CL"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"Afp-cXAFN1eiOEDTW7PDTsT"}} / https://www.instagram.com/p/DfSJ6_oF1vS/
-- あぶり清水 本店 / 新橋 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A_lfcERT0Bv2o71Bq3aY8Bp"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"ABrfOfGSJkr6aIY2CLb2C1d"}} / https://www.instagram.com/p/DfQp85NFFHI/
+- 焼肉&ホルモン食べ放題 江戸門 新橋店 / 新橋 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"ApJiY0M7Rn0TEY8UOytxwj_"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"Aw63h4wo6sCrADarFhzrTlF"}} / https://www.instagram.com/p/DgVZK0zklIT/
+- 四文屋 江古田南口店 / 江古田 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AZ-4IhhA4bE5re8WNk1tPAa"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AXpR22BR1hgj2AT0poOd6vd"}} / https://www.instagram.com/p/DgS8RpfDyDK/
+- 築地食堂源ちゃん 汐留シティセンター店 / 新橋 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AF3nN_AA4YuQkHusZj0spvs"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AQ6P3lTaEppLvdgK4mKDL6n"}} / https://www.instagram.com/p/DgQXfFMjcM-/
+- 麺屋 こころ 練馬店 / 練馬 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A92DjfRP-nP3w2NrjnlkW1V"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AGaionPlFlnD4B9MsBDRZ01"}} / https://www.instagram.com/p/DgNYR0GF5FN/
+- 四ツ谷 バルカン / 四ツ谷 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AA-QlVvlhGMOxB9BQzCMqLL"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AYe_xui9RfQW2us4LvZT5ke"}} / https://www.instagram.com/p/DgLmctljXGh/
 
 ## Saved Top Posts
-- CONA 江古田店 / 江古田 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AERTIuuXsABwh8ZT5Z0Qlbx"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AMjZGc1Gh7DDItU0-qcEDkz"}} / https://www.instagram.com/p/DgDjtqTl1tp/
-- おにやんま 新橋店 / 新橋 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AxU2LyeZgcdQQFUWuSUPZWw"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A4PiC-dieac74xFNkU4JUDR"}} / https://www.instagram.com/p/DgAwkfDF_fL/
-- 食べ飲み放題 焼肉ダイニング ちからや 品川店 / 品川 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A2xScyZKjSHZDKDIFnxzIeB"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AFcdeKLspJdQqPBvx7uXH6c"}} / https://www.instagram.com/p/Df_94coGdD-/
-- 長男、ほそのたかし / 江古田 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A5M_fvkYayiClk-25QYU_CL"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"Afp-cXAFN1eiOEDTW7PDTsT"}} / https://www.instagram.com/p/DfSJ6_oF1vS/
-- あぶり清水 本店 / 新橋 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A_lfcERT0Bv2o71Bq3aY8Bp"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"ABrfOfGSJkr6aIY2CLb2C1d"}} / https://www.instagram.com/p/DfQp85NFFHI/
+- 焼肉&ホルモン食べ放題 江戸門 新橋店 / 新橋 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"ApJiY0M7Rn0TEY8UOytxwj_"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"Aw63h4wo6sCrADarFhzrTlF"}} / https://www.instagram.com/p/DgVZK0zklIT/
+- 四文屋 江古田南口店 / 江古田 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AZ-4IhhA4bE5re8WNk1tPAa"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AXpR22BR1hgj2AT0poOd6vd"}} / https://www.instagram.com/p/DgS8RpfDyDK/
+- 築地食堂源ちゃん 汐留シティセンター店 / 新橋 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AF3nN_AA4YuQkHusZj0spvs"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AQ6P3lTaEppLvdgK4mKDL6n"}} / https://www.instagram.com/p/DgQXfFMjcM-/
+- 麺屋 こころ 練馬店 / 練馬 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A92DjfRP-nP3w2NrjnlkW1V"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AGaionPlFlnD4B9MsBDRZ01"}} / https://www.instagram.com/p/DgNYR0GF5FN/
+- 四ツ谷 バルカン / 四ツ谷 / reach=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AA-QlVvlhGMOxB9BQzCMqLL"}} / saved=unsupported: Instagram API error 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AYe_xui9RfQW2us4LvZT5ke"}} / https://www.instagram.com/p/DgLmctljXGh/
 
 ## Areas To Lean Into
+- 新橋: posts=6, avg_reach=0.0, avg_saved=0.0
 - 江古田: posts=4, avg_reach=0.0, avg_saved=0.0
-- 新橋: posts=5, avg_reach=0.0, avg_saved=0.0
+- 練馬: posts=1, avg_reach=0.0, avg_saved=0.0
+- 四ツ谷: posts=1, avg_reach=0.0, avg_saved=0.0
+- 西武新宿: posts=1, avg_reach=0.0, avg_saved=0.0
+- 池袋: posts=3, avg_reach=0.0, avg_saved=0.0
 - 品川: posts=1, avg_reach=0.0, avg_saved=0.0
 - 新宿西口: posts=1, avg_reach=0.0, avg_saved=0.0
-- 内幸町: posts=1, avg_reach=0.0, avg_saved=0.0
-- 新宿三丁目: posts=1, avg_reach=0.0, avg_saved=0.0
-- 池袋: posts=3, avg_reach=0.0, avg_saved=0.0
-- 東京ディズニーシー・ステーション: posts=2, avg_reach=0.0, avg_saved=0.0
 
 ## Genres To Lean Into
-- グルメ: posts=12, avg_reach=0.0, avg_saved=0.0
-- 焼肉: posts=2, avg_reach=0.0, avg_saved=0.0
-- 居酒屋: posts=4, avg_reach=0.0, avg_saved=0.0
-- ラーメン: posts=1, avg_reach=0.0, avg_saved=0.0
+- 焼肉: posts=3, avg_reach=0.0, avg_saved=0.0
+- 居酒屋: posts=5, avg_reach=0.0, avg_saved=0.0
+- グルメ: posts=10, avg_reach=0.0, avg_saved=0.0
+- 寿司: posts=1, avg_reach=0.0, avg_saved=0.0
 - ベーカリー: posts=4, avg_reach=0.0, avg_saved=0.0
-- 中華: posts=2, avg_reach=0.0, avg_saved=0.0
+- ラーメン: posts=1, avg_reach=0.0, avg_saved=0.0
+- 中華: posts=1, avg_reach=0.0, avg_saved=0.0
 
 ## Next Actions
 - 保存数とリーチが高いエリア・ジャンルを次の投稿で優先する。
