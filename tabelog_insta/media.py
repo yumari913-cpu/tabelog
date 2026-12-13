@@ -31,11 +31,27 @@ def safe_name(value):
 
 
 def download_image(url, review_id, index=0):
+    from PIL import Image
+
     ensure_dirs()
-    ext = ".jpg"
-    path = MEDIA_DIR / f"{review_id}_{index}{ext}"
+    path = MEDIA_DIR / f"{review_id}_source_{safe_name(url)}.jpg"
     if path.exists():
-        return path
+        try:
+            with Image.open(path) as image:
+                image.load()
+            return path
+        except (OSError, ValueError):
+            path.unlink(missing_ok=True)
+    with tempfile.TemporaryDirectory(dir=MEDIA_DIR) as temp_dir:
+        candidate = Path(temp_dir) / "photo.jpg"
+        _fetch_image(url, candidate)
+        with Image.open(candidate) as image:
+            image.load()
+        candidate.replace(path)
+    return path
+
+
+def _fetch_image(url, path):
     curl = shutil.which("curl")
     if curl:
         with tempfile.NamedTemporaryFile() as cookie_file:
@@ -242,9 +258,6 @@ def select_best_image_urls(image_urls, review_id, limit=6):
                 candidates.append((image_quality_score(image), index, image_url))
         except Exception:
             continue
-
-    if not candidates:
-        return image_urls[:limit]
 
     candidates.sort(key=lambda item: (-item[0], item[1]))
     return [image_url for _, _, image_url in candidates[:limit]]

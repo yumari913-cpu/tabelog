@@ -68,6 +68,8 @@ def main():
         review["review_id"],
         limit=6,
     )
+    if not review["image_urls"]:
+        raise RuntimeError(f"No readable photos for {review_id}.")
     review["caption"] = build_caption(
         review.get("restaurant_name", ""),
         review.get("area_category", ""),
