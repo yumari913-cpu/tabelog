@@ -6,6 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from tabelog_insta.media import NAME_LAYOUT_VERSION
 
 def load_image(path):
     try:
@@ -153,6 +154,8 @@ def main():
 
     manifest_path = Path(args.manifest)
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if manifest.get("name_layout_version") != NAME_LAYOUT_VERSION:
+        raise ValueError("Cover name layout is unchecked. Rebuild these assets on the Mac.")
     validate_cover(Path(manifest["cover_path"]))
 
     story_path = manifest.get("story_path")

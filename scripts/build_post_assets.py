@@ -9,6 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from tabelog_insta.config import load_config
 from tabelog_insta.media import (
+    NAME_LAYOUT_VERSION,
     generate_feed_cover_image,
     generate_story_image,
     prepare_feed_photo,
@@ -55,7 +56,11 @@ def main():
             for path in expected_paths
             if isinstance(path, str) and path and (path.endswith(".jpg") or path.endswith(".jpeg") or path.endswith(".png"))
         ]
-        if local_paths and all(Path(path).exists() for path in local_paths):
+        if (
+            manifest.get("name_layout_version") == NAME_LAYOUT_VERSION
+            and local_paths
+            and all(Path(path).exists() for path in local_paths)
+        ):
             print(f"review_id={review_id}")
             print(f"manifest={manifest_path}")
             print(f"cover={manifest.get('cover_path', '')}")
@@ -102,6 +107,7 @@ def main():
         prepared_image_paths.append(str(public_photo))
 
     manifest = {
+        "name_layout_version": NAME_LAYOUT_VERSION,
         "review_id": review["review_id"],
         "review_url": review["review_url"],
         "restaurant_name": review.get("restaurant_name", ""),

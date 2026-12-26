@@ -115,7 +115,7 @@ def font(size, bold=False):
 
 
 def wrap_text(draw, text, text_font, max_width):
-    if " " in text and re.search(r"[A-Za-z]", text):
+    if len(text.split()) > 1:
         lines = []
         current = ""
         for word in text.split():
@@ -145,11 +145,28 @@ def wrap_text(draw, text, text_font, max_width):
     return lines
 
 
+RESTAURANT_NAME_BREAKS = {
+    "とんかつまるや 新橋駅前本店": ("とんかつまるや", "新橋駅前本店"),
+    "ビーフ キッチン スタンド 西新宿店": ("ビーフ キッチン スタンド", "西新宿店"),
+    "炭火焼き鳥&地鶏割烹 酉壱 別邸": ("炭火焼き鳥&地鶏割烹", "酉壱 別邸"),
+}
+NAME_LAYOUT_VERSION = 1
+
+
 def fit_text_lines(draw, text, max_width, max_lines, max_total_height, start_size, min_size):
-    for size in range(start_size, min_size - 1, -4):
+    text = " ".join(text.split())
+    preferred_lines = RESTAURANT_NAME_BREAKS.get(text)
+    sizes = list(range(start_size, min_size, -4)) + list(range(min_size, 11, -1))
+    for size in sizes:
         text_font = font(size, bold=True)
-        lines = wrap_text(draw, text, text_font, max_width)
+        lines = list(preferred_lines) if preferred_lines else wrap_text(draw, text, text_font, max_width)
         if len(lines) > max_lines:
+            continue
+        if any(
+            line[0] in "、。）」』】！？・ー&＆"
+            or line[-1] in "（「『【&＆"
+            for line in lines if line
+        ):
             continue
         line_boxes = [draw.textbbox((0, 0), line, font=text_font) for line in lines]
         line_heights = [box[3] - box[1] for box in line_boxes]
@@ -158,16 +175,7 @@ def fit_text_lines(draw, text, max_width, max_lines, max_total_height, start_siz
         if widest <= max_width and total_height <= max_total_height:
             return text_font, lines, total_height, int(size * 0.2)
 
-    text_font = font(min_size, bold=True)
-    lines = wrap_text(draw, text, text_font, max_width)[:max_lines]
-    if lines:
-        overflow = wrap_text(draw, lines[-1], text_font, max_width - 60)
-        if overflow:
-            lines[-1] = overflow[0].rstrip("、,。") + "…"
-    line_boxes = [draw.textbbox((0, 0), line, font=text_font) for line in lines]
-    line_heights = [box[3] - box[1] for box in line_boxes]
-    total_height = sum(line_heights) + max(0, len(lines) - 1) * int(min_size * 0.2)
-    return text_font, lines, total_height, int(min_size * 0.2)
+    raise ValueError("Restaurant name does not fit within the cover text area.")
 
 
 def cover_crop(image, width=1080, height=1350):
