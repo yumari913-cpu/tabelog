@@ -1,6 +1,11 @@
 import argparse
 import csv
+import unicodedata
 from pathlib import Path
+
+
+def store_key(name):
+    return "".join(unicodedata.normalize("NFKC", name or "").casefold().split())
 
 
 def read_csv(path):
@@ -19,11 +24,12 @@ def main():
     review_rows = read_csv(Path(args.csv_path))
     posted_rows = read_csv(Path(args.posted_path))
     posted_urls = {row.get("レビューURL", "").strip() for row in posted_rows}
+    posted_stores = {store_key(row.get("店名")) for row in posted_rows} - {""}
 
     next_row = None
     for row in review_rows:
         review_url = row.get("レビューURL", "").strip()
-        if review_url and review_url not in posted_urls:
+        if review_url and review_url not in posted_urls and store_key(row.get("店名")) not in posted_stores:
             next_row = row
             break
 

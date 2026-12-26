@@ -24,7 +24,7 @@ on:
 
 concurrency:
   group: daily-instagram-post
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   post:
@@ -34,6 +34,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -140,7 +142,7 @@ jobs:
             --github-run "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
 
       - name: Commit posted marker
-        if: steps.today.outputs.should_post == 'true' && steps.select.outputs.has_next == 'true' && (github.event.inputs.dry_run || 'false') == 'false'
+        if: ${{ !cancelled() && steps.today.outputs.should_post == 'true' && steps.select.outputs.has_next == 'true' && (github.event.inputs.dry_run || 'false') == 'false' }}
         shell: bash
         run: |
           set -euo pipefail

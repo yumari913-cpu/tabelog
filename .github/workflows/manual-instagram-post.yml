@@ -25,6 +25,10 @@ on:
           - "short"
           - "review"
 
+concurrency:
+  group: daily-instagram-post
+  cancel-in-progress: false
+
 jobs:
   post:
     runs-on: ubuntu-latest
@@ -33,6 +37,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -99,3 +105,13 @@ jobs:
               --manifest "${{ steps.build.outputs.manifest }}" \
               --raw-base-url "${RAW_BASE}"
           fi
+
+      - name: Save feed publication record
+        if: ${{ !cancelled() }}
+        run: |
+          git diff --quiet -- posted_review_urls.csv && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posted_review_urls.csv
+          git commit -m "Record manual Instagram feed publication"
+          git push

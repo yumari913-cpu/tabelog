@@ -22,21 +22,23 @@ def main():
     parser.add_argument("--github-run", default="")
     parser.add_argument("--target-date-jst", default="")
     args = parser.parse_args()
+    mark_posted(Path(args.posted_path), args.review_url, args.restaurant_name, args.github_run, args.target_date_jst)
 
-    path = Path(args.posted_path)
+
+def mark_posted(path, review_url, restaurant_name, github_run, target_date_jst):
     rows = read_rows(path)
-    review_url = args.review_url.strip()
+    review_url = review_url.strip()
     if any(row.get("レビューURL", "").strip() == review_url for row in rows):
         print("already_marked=true")
         return
 
     rows.append(
         {
-            "投稿対象日JST": args.target_date_jst,
+            "投稿対象日JST": target_date_jst,
             "投稿日時UTC": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
-            "店名": args.restaurant_name,
+            "店名": restaurant_name,
             "レビューURL": review_url,
-            "GitHub Run": args.github_run,
+            "GitHub Run": github_run,
         }
     )
 

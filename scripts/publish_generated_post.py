@@ -1,12 +1,16 @@
 import argparse
 import json
+import os
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from tabelog_insta.config import load_config
 from tabelog_insta.instagram import InstagramClient
+from scripts.mark_review_posted import mark_posted, read_rows
+from scripts.select_next_review import store_key
 
 
 def main():
@@ -53,7 +57,21 @@ def main():
         print(json.dumps(results, ensure_ascii=False, indent=2))
         return
 
+    ledger = Path("posted_review_urls.csv")
+    review_url = manifest["review_url"]
+    restaurant = manifest["restaurant_name"]
+    key = store_key(restaurant)
+    if any(
+        row["レビューURL"].strip() == review_url
+        or (key and store_key(row["店名"]) == key)
+        for row in read_rows(ledger)
+    ):
+        raise SystemExit("Feed publication blocked: review or restaurant already posted.")
     results["feed"] = client.publish_carousel(image_urls, manifest.get("caption", ""))
+    if os.environ.get("GITHUB_RUN_ID"):
+        run_url = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
+        today = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
+        mark_posted(ledger, review_url, restaurant, run_url, today)
     if story_url and not args.skip_story:
         results["story"] = client.publish_story(story_url)
 
